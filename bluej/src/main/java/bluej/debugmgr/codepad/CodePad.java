@@ -1080,6 +1080,8 @@ public class CodePad extends VBox
     public void clearHistoryView()
     {
         historyView.getItems().clear();
+        currentCommand = "";
+        textParser = null;
     }
 
     private void executeCommand(String command)
